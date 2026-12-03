@@ -23,8 +23,15 @@
 | 🎞️ **Animasi** | 163 frame, 1,26 MB, tersimpan di flash (tanpa SD card) |
 | 💾 **Memori** | Program 1,6 MB (48% dari partisi default 3 MB), RAM global 47 KB (14%) |
 | 🪄 **Transparansi** | 151 dari 163 frame memakai piksel transparan; hanya piksel yang berubah yang dikirim ke layar |
-| ✅ **Verifikasi** | 163 frame × 3 putaran identik piksel-per-piksel dengan decoder Pillow dan ffmpeg (diuji di PC), lalu dijalankan di perangkat asli |
+| ✅ **Verifikasi** | 163 frame × 3 putaran identik piksel-per-piksel dengan decoder Pillow dan ffmpeg (diuji di PC), lalu dijalankan di perangkat asli ([video](docs/demo.mp4)) |
 | 🔋 **Mandiri** | Cukup charger HP, power bank, atau LiPo 1S; tidak butuh laptop setelah di-upload |
+
+## 🎥 Bukti di Perangkat
+
+<p align="center">
+  <a href="docs/demo.mp4"><img src="docs/demo.gif" alt="Rangkaian XIAO ESP32-S3 dan TFT 240x240 di breadboard sedang memutar animasi GIF" width="60%"></a>
+  <br><sub>Rangkaian asli di breadboard, sedang memutar animasi dari flash. Klik gambar untuk video lengkap (<a href="docs/demo.mp4">demo.mp4</a>, 6 detik).</sub>
+</p>
 
 ## 🔌 Rangkaian
 
@@ -127,6 +134,8 @@ Ingin lebih hemat? Redupkan backlight: ganti `digitalWrite(PIN_BLK, HIGH);` menj
 │   └── Caprigifcropted-ezgif_com-optimize.h    # GIF sebagai array C (1,26 MB data)
 ├── docs/
 │   ├── banner.gif                              # pratinjau di README
+│   ├── demo.gif                                # cuplikan rangkaian asli
+│   ├── demo.mp4                                # video bukti di perangkat
 │   ├── schematic.png                           # skematik wiring
 │   └── schematic.svg                           # versi vektor skematik
 ├── LICENSE
