@@ -61,8 +61,7 @@ Pin RES, DC, dan BLK sengaja dipasang di D3, D1, dan D0 supaya kabel tidak salin
 1. **Board Manager**: pasang **esp32 by Espressif Systems versi 3.x**. Versi 2.x tidak bisa mengompilasi library layarnya.
 2. **Library Manager**: pasang **GFX Library for Arduino** (Moon On Our Nation) dan **AnimatedGIF** (Larry Bank).
 3. Unduh repo ini (**Code → Download ZIP**), lalu **ekstrak dulu**.
-   > [!IMPORTANT]
-   > Jangan membuka `.ino` langsung dari dalam ZIP. Windows hanya menyalin file `.ino` ke folder sementara, sehingga muncul error `Caprigifcropted-ezgif_com-optimize.h: No such file or directory`.
+   > ⚠️ **Penting:** jangan membuka `.ino` langsung dari dalam ZIP. Windows hanya menyalin file `.ino` ke folder sementara, sehingga muncul error `Caprigifcropted-ezgif_com-optimize.h: No such file or directory`.
 4. Buka `GIF_Player/GIF_Player.ino`. Pastikan ada dua tab: `.ino` dan `.h`.
 5. Pilih board **XIAO_ESP32S3** dan port COM-nya. Setting lain biarkan default.
 6. Klik **Upload**. Kalau port tidak muncul, tahan tombol **BOOT** sambil mencolok USB.
